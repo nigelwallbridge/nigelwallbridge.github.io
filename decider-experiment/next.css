@@ -1,0 +1,8 @@
+/* Keep the form and Live Decision Panel in separate rows: no overlay on mobile controls. */
+body.decision-view{height:var(--decision-height,100dvh);overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:10px 0 max(12px,env(safe-area-inset-bottom));gap:0}
+body.decision-view>header{grid-row:1;width:100%;padding-top:12px;padding-bottom:15px}
+body.decision-view #app{grid-row:2;overflow-y:auto;overscroll-behavior-y:contain;min-height:0;max-height:none;width:100%;margin:0 auto;padding-bottom:24px;scroll-padding:20px}
+body.decision-view>footer,body.decision-view>p.quiet{display:none}
+body.decision-view #experiment-feedback{position:static;grid-row:3;justify-self:center;transform:none;bottom:auto;margin:8px 0 0;width:min(calc(100% - 40px),500px);max-height:34vh}
+.action-names{display:grid;gap:12px;margin:16px 0 24px}.action-names label{display:grid;gap:5px;font-size:14px;color:var(--muted)}.action-names input{font:inherit;font-size:17px;color:#ecf2ed;background:#1b2821;border:1px solid var(--line);padding:12px;border-radius:12px;width:100%;min-height:48px}
+.probability-choice{margin:26px 0 20px}.probability-choice legend{font-size:17px}.second-probability{margin:20px 0}.extended-intro{margin:24px 0;padding:18px 0;border-top:1px solid var(--line)}.extended-intro h2{font-size:22px}.extended-intro p,.extended-note p{font-size:14px}.conditional-graph{width:100%;height:auto;overflow:visible;margin:12px 0 24px}.conditional-graph .axis{fill:none;stroke:var(--muted);stroke-width:1}.conditional-graph .curve{fill:none;stroke:var(--lime);stroke-width:2}.conditional-graph text{fill:#ecf2ed;font-size:10px}.example-input-intro .example-input-title{font-size:29px}.topline .back{min-width:100px;text-align:left}
