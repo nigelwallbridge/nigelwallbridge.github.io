@@ -3,7 +3,7 @@
   "environment": "staging",
   "libraryVersion": "editorial-master-04",
   "marketingVersion": "marketing-frontpage-02",
-  "cacheVersion": "fd0aea018dfe0a78",
+  "cacheVersion": "19a2a1cb901c87a5",
   "files": [
     "catalog.js",
     "classic/index.html",
@@ -21,7 +21,7 @@
     "icon-maskable.png",
     "index.html",
     "information.a17c931e4b86.js",
-    "instrument.af641e13417f.js",
+    "instrument.975666a27394.js",
     "instrument.b3dd6765b8d4.css",
     "manifest.webmanifest",
     "marketing.985cd3064474.js",
@@ -37,7 +37,7 @@
   ],
   "renamed": {
     "model.js": "model.497fcb50bc74.js",
-    "instrument.js": "instrument.af641e13417f.js",
+    "instrument.js": "instrument.975666a27394.js",
     "instrument.css": "instrument.b3dd6765b8d4.css",
     "offline.js": "offline.c6cdea62d712.js",
     "presentation.js": "presentation.52b759fd6eda.js",
