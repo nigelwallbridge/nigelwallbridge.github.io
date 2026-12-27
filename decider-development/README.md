@@ -41,6 +41,6 @@ Monetary entry supports finite values up to ±1 trillion, with two decimal place
 ## Rollback
 Current protected baseline: `four-mixed-production-1`, commit `56c5c08a0f157e74a0deb18f9e64b81fe967366a`, Render deployment `dep-dcnt2tei0phs73cf22b0` on `srv-dc23rrmq1p3s73bmq9sg`.
 
-Until production approval, nothing needs rolling back: no production file or configuration changes are authorised. The separate staging commit can be reversed independently.
+The owner approved promotion of 1.21.0-rc.1 to production as 1.21.0. The preceding four-mixed-production-1 deployment remains the immediate rollback target. The permanent staging preview and its reviewed assets are retained unchanged. Production verification and the new deployment identifier are recorded in the release report.
 
 After a future approved promotion, roll back only the standalone website to the recorded prior deployment, or restore its exact static recovery artifacts. Do not revert the shared repository wholesale. Preserve old immutable assets and verify service-worker update/restart, offline use and displayed version. Never clear a user's browser data as the default update strategy.
