@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "marketing-2026-12-27-1",
+  "version": "marketing-frontpage-02",
   "compatibleSchema": 1,
   "brand": {
     "name": "THE DECIDER"
@@ -30,5 +30,33 @@
   "advisory": {
     "prompt": "Facing a complex decision in your business? Resolution Advisory can help you examine the alternatives and their trade-offs.",
     "action": "Contact Resolution Advisory"
+  },
+  "campaigns": [
+    {
+      "id": "interesting",
+      "headline": "The World's Most Interesting Decisions",
+      "support": "Explore the dilemmas that shape our lives, our businesses and our world."
+    },
+    {
+      "id": "best-choice",
+      "headline": "There is a best choice. Let's find it.",
+      "support": "Understand the risk. Make a choice you can explain and defend."
+    },
+    {
+      "id": "best-choice-science",
+      "headline": "There is a best choice. Let's find it.",
+      "support": "Information science, not AI guesswork."
+    }
+  ],
+  "rotation": {
+    "policy": "alternate-session",
+    "ids": [
+      "interesting",
+      "best-choice"
+    ]
+  },
+  "banner": {
+    "visible": true,
+    "text": "NEW AND COMPLETELY AI FREE"
   }
 }
