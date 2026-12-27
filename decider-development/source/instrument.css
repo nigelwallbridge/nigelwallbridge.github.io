@@ -30,3 +30,5 @@
 body:has(#release-update:not([hidden])){grid-template-rows:auto auto minmax(0,1fr) auto}
 button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
 @media(max-width:360px){#verdict{font-size:17px}#live-warning{font-size:11px}.preview{font-size:10px}}
+
+.featured{margin:28px 0;padding:20px 0;border-top:1px solid #53675a}.featured h2{font-size:23px;line-height:1.25;margin:10px 0}.featured p{line-height:1.5}.featured button{font:inherit;color:var(--lime);background:none;border:0;text-align:left;min-height:44px;padding:8px 0;cursor:pointer}.question-context{font-size:12px;line-height:1.5;color:var(--muted);margin:0 0 16px}.question-context summary{min-height:36px;cursor:pointer}.variation-picker{display:grid;gap:8px;margin:12px 0}.variation-picker select{font:inherit;min-height:48px;width:100%;background:#203129;color:#edf4ee;border:1px solid #53675a;border-radius:12px;padding:10px}.decision-context p{line-height:1.6}.home h1{font-size:36px}

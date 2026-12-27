@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "The Decider — Staging",
-  "short_name": "Decider Staging",
+  "name": "The Decider",
+  "short_name": "The Decider",
   "description": "There is a best choice. Let’s find it. Explore your decisions about money and happiness.",
   "lang": "en",
   "start_url": "./",

@@ -1,0 +1,9 @@
+/* Public marketing copy only. Cache is base-URL scoped; no answers are stored. */
+(()=>{
+ const base=new URL('./',location.href),key='decider:'+base.href+':marketing-v1';let value=null,refreshing=null;
+ function validate(d){if(d?.schema!==1||d.compatibleSchema!==1||typeof d.version!=='string')throw Error('Unsupported marketing content');for(const [section,fields]of Object.entries({brand:['name'],home:['headline','intro','own','explore','feature_label','feature_action'],feature:['exampleId','teaser'],library:['intro'],result:['explore'],about:['method','limit'],advisory:['prompt','action']}))for(const field of fields)if(typeof d[section]?.[field]!=='string'||d[section][field].length>1000)throw Error('Invalid marketing field');if(!Experiment6.configs[d.feature.exampleId])throw Error('Unknown featured decision');return d;}
+ function publish(d){const changed=value?.version!==d.version;value=d;if(changed)document.dispatchEvent(new Event('decider-marketing'));}
+ async function refresh(){if(refreshing)return refreshing;refreshing=(async()=>{try{const r=await fetch(new URL('marketing.json',base),{cache:'no-store',signal:AbortSignal.timeout(2500)});if(!r.ok)throw Error('Marketing unavailable');const d=validate(await r.json());publish(d);if('caches'in window)await(await caches.open(key)).put(new URL('marketing.json',base),new Response(JSON.stringify(d),{headers:{'Content-Type':'application/json'}}));}catch{if(!value&&'caches'in window)try{const r=await(await caches.open(key)).match(new URL('marketing.json',base))||await caches.match(new URL('marketing.json',base));if(r)publish(validate(await r.json()));}catch{}}})().finally(()=>refreshing=null);return refreshing;}
+ globalThis.DeciderMarketing={get value(){return value;},refresh,validate};
+ window.addEventListener('online',refresh);document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
+})();

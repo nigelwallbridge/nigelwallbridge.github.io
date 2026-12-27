@@ -1,5 +1,5 @@
-const CACHE_NAME="staging-1.21.0-rc.1";
-const FILES=["index.html","app.c03e972ddbe4.js","dynamic-labels.bb97f5b0fe28.js","engine.aa50e5af8461.js","examples.c82ae16233e9.js","explanations.410db37443dd.js","icon-192.png","icon-512.png","icon-maskable.png","information.c65482b40aec.js","install.9c0275db6e06.js","manifest.webmanifest","opening-demo.ab6d2bb9cc12.js","precision.da96ebac7d60.js","services.f596c2a358c4.js","settings.staging.js","style.4ec06b51bac1.css","threshold-chart.680702ffa774.js","welcome.05ec25a32143.css","welcome.7c9f38725fb8.js"];
+const CACHE_NAME="staging-1.22.0";
+const FILES=["index.html","app.c03e972ddbe4.js","dynamic-labels.bb97f5b0fe28.js","engine.aa50e5af8461.js","examples.c82ae16233e9.js","explanations.410db37443dd.js","icon-192.png","icon-512.png","icon-maskable.png","information.c65482b40aec.js","install.9c0275db6e06.js","manifest.webmanifest","opening-demo.ab6d2bb9cc12.js","precision.da96ebac7d60.js","services.f596c2a358c4.js","settings.505b41965d62.js","style.4ec06b51bac1.css","threshold-chart.680702ffa774.js","welcome.05ec25a32143.css","welcome.7c9f38725fb8.js"];
 const BASE=new URL('./',self.location.href);
 const PREFIX='decider:'+BASE.href+':';
 const CACHE=PREFIX+CACHE_NAME;

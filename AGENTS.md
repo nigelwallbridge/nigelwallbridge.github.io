@@ -33,7 +33,7 @@ The Decider should be engaging, intuitive, trustworthy, quick and accessible wit
 ## Development and release
 - Make small, focused, reversible changes. Avoid unrelated refactoring, speculative features and new infrastructure.
 - Inspect the live release, repository instructions and relevant tests first.
-- Verify all 27 example inputs/results and run the complete established regression suite for release candidates; add targeted tests.
+- Verify every published example’s inputs/results and run the complete established regression suite for release candidates; add targeted tests.
 - Graphs must use current translated inputs and the same calculator. Vary one stated assumption at a time, preserve other inputs, and identify resource boundaries and approximate searches honestly.
 - Preserve offline/install/contact/information functionality. Distinguish physical-device testing from emulation.
 - Keep production `sigfi/` untouched while preparing staging. Render's existing production root is `sigfi`; do not change its service settings.
@@ -45,3 +45,6 @@ The Decider should be engaging, intuitive, trustworthy, quick and accessible wit
 - Do not buy, upgrade plans, invite testers, merge unrelated PRs or change DNS without appropriate explicit authority.
 
 Routine reports should fit one or two pages: changes, reasons, validation, limitations, staging URL and exact build. Reserve extensive review packages for significant mathematical, architectural or interface changes. An improvement-register entry alone is not implementation authority.
+
+## Editorial content releases
+The active library is versioned independently in examples.json, with stable example IDs, explicit deterministic mappings and configured sensitivity tests. Marketing uses marketing.json and must not alter numerical assumptions. Validate content before retaining it offline; preserve the last valid revision. Never replace a decision configuration already in progress. The owner may explicitly authorise direct editorial deployment after validation, waiving a separate staging review for that release. Such a waiver does not waive mathematical or functional tests, recovery, or post-deployment verification. The original Word files remain read-only sources; produce a reconciled revision for approved corrections.
