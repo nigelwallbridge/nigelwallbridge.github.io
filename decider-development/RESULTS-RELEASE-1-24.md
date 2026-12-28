@@ -1,0 +1,17 @@
+# Results experience release 1.24.0
+
+Owner-authorised direct production release following validation; no further staging review required. Extends the reviewed RP1 presentation across 46 examples, 49 profiles and all 12 supported direct-entry configurations. Original 305 questions, defaults, mappings, weights, sensitivities and calculation modules are unchanged. Only resultView metadata and the library version change in examples.json. Draft 05 reconciles the results content; Draft 04 remains preserved.
+
+## Presentation and graph diagnostics
+
+Recommendation and conditional context first; expandable Why, What would change, Explore graph, Answers, Assumptions and Calculation follow. The duplicate question-entry panel is hidden on results only. Direct entry reuses user labels without invented context. Public/medical illustrative safeguards remain. Graphs name alternatives; numeric scores are optional, not financial returns. Money x scales are logarithmic, disclosed; probability, emotion and vertical scales are linear. Current answer, verified preference crossing and resource boundaries are distinct.
+
+Probabilities use the affine comparison across admissible endpoints, with engine-verified preferences on both sides. A resource-failing endpoint is not reported as a two-sided switch. Single-dimension Normal resources use the unchanged original resourceThresholds diagnostic. Mixed and Extended resource searches are bounded sampled searches; they disclose that narrow or outside-range crossings can be missed. Multiple crossings, no established crossing, equality and unresolved comparisons are distinct. Happiness reserve switches are checked against valid whole-number answers. Every plot point and diagnostic comparison uses the unchanged existing engines.
+
+Illustrative variations overlay only their specified changes on current answers, state whether the result changes, and never silently restore defaults. Switching calculations are lazy to keep the initial result fast. Monetary slider increments normally yield 100–200 readable intervals, recalculate with ranges, and preserve exact manual values. Probability controls retain tiny odds separately; emotion keeps its original limits and vocabulary.
+
+## Validation and release boundary
+
+Established 316 cases, 184 earlier oracle cases, 80 sensitivities and eight legacy suites pass. All 49 profile definitions match production after removing new resultView metadata. Seven core mathematical/translation modules match production byte-for-byte. Diagnostic tests cover 125 axes, 100 crossings (200 independently checked sides at 120 decimal places), multiple Normal/Mixed/Extended roots, endpoint exhaustion, equality, unresolved comparisons, zero weights and critical-example reversals. Browser tests cover all 46 examples, three optional profiles, 12 direct configurations, 116 base graph axes, exact editing, answer retention, variations, offline use and 320/390/1280 layouts. Browser emulation is not a physical-phone test.
+
+Production remains 1.23.0-rc.1 until the separate promotion/deployment. Recovery source: 4b05eb670e20bc5f335087ca07aabf0bc831cdd9. Keep old immutable files for open pages and offline migration; do not alter Render settings, MCP, authentication, marketing or retired legacy routes. Rollback restores only sigfi paths from that source in a forward commit and deploys the existing service. Do not reset unrelated repository history.

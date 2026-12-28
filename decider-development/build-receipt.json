@@ -1,9 +1,9 @@
 {
-  "release": "results-prototype-1",
+  "release": "1.24.0",
   "environment": "staging",
-  "libraryVersion": "editorial-results-prototype-1",
+  "libraryVersion": "editorial-1.24.0",
   "marketingVersion": "marketing-frontpage-02",
-  "cacheVersion": "c1ffa074725d62c4",
+  "cacheVersion": "5e17dbbf2ac5b264",
   "files": [
     "catalog.js",
     "classic/index.html",
@@ -11,6 +11,7 @@
     "classic/sw.js",
     "contact.9d9d3565ed2d.js",
     "controls.8e4f01414e6e.js",
+    "diagnostics.5281f82a0c15.js",
     "editorial.bc31684f1a0a.js",
     "engine.aa50e5af8461.js",
     "examples.json",
@@ -21,7 +22,7 @@
     "icon-maskable.png",
     "index.html",
     "information.a17c931e4b86.js",
-    "instrument.28a38d913143.js",
+    "instrument.4618bd38986b.js",
     "instrument.b3dd6765b8d4.css",
     "manifest.webmanifest",
     "marketing.985cd3064474.js",
@@ -31,15 +32,15 @@
     "offline.c6cdea62d712.js",
     "precision.da96ebac7d60.js",
     "presentation.52b759fd6eda.js",
-    "results.0a57bbd866f2.js",
     "results.10024cbb16b4.css",
+    "results.731d991a502a.js",
     "settings.505b41965d62.js",
     "style.4ec06b51bac1.css",
     "sw.js"
   ],
   "renamed": {
     "model.js": "model.497fcb50bc74.js",
-    "instrument.js": "instrument.28a38d913143.js",
+    "instrument.js": "instrument.4618bd38986b.js",
     "instrument.css": "instrument.b3dd6765b8d4.css",
     "offline.js": "offline.c6cdea62d712.js",
     "presentation.js": "presentation.52b759fd6eda.js",
@@ -49,7 +50,8 @@
     "information.js": "information.a17c931e4b86.js",
     "contact.js": "contact.9d9d3565ed2d.js",
     "settings.js": "settings.505b41965d62.js",
-    "results.js": "results.0a57bbd866f2.js",
-    "results.css": "results.10024cbb16b4.css"
+    "results.js": "results.731d991a502a.js",
+    "results.css": "results.10024cbb16b4.css",
+    "diagnostics.js": "diagnostics.5281f82a0c15.js"
   }
 }
