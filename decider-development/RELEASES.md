@@ -2,6 +2,7 @@
 
 | Release | Date | Source reference | Summary |
 |---|---|---|---|
+| results-prototype-1 | 2026-12-27 | Exact staging commit in review report | Opt-in football results, current-answer switching diagnostics, graphs and adaptive monetary steps. Staging only. |
 | 1.23.0-rc.1 | 2026-12-27 | Reviewed dabfdad96f8daa86c5f39814b3fdb5d5999a1b86; promotion commit in production report | Owner-approved production promotion, integrated information/contact and legacy redirects. Previous 1.22.0 retained for rollback. |
 | 1.22.0 | 2026-12-27 | Exact production promotion commit recorded in release report and Git history | Owner-authorised 46-example editorial release, four sensitivity corrections, nine financial-resource questions, independent marketing configuration and safe automatic content refresh. |
 | 1.21.0 | 2026-12-27 | 3af6ade6ae7757e5a65d53069bd376df3e5e37d4 | Immediate rollback release; reviewed graphs/status corrections and permanent staging. |

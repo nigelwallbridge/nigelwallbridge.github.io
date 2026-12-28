@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "editorial-master-04",
+  "version": "editorial-results-prototype-1",
   "sourceDraft": 3,
-  "release": "1.22.0",
+  "release": "results-prototype-1",
   "order": [
     "get-married",
     "football-recruitment",
@@ -324,6 +324,41 @@
         "editorialSource": {
           "draft": 3,
           "number": 2
+        },
+        "resultView": {
+          "version": 1,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Make the investment",
+          "stayLabel": "Don't make the investment",
+          "reasons": {
+            "go": "On your estimates, the potential financial rewards of recruiting better players justify the financial risk to the club under the model.",
+            "stay": "On your estimates, the potential financial rewards of recruiting better players do not justify the financial risk to the club.",
+            "goNoLoss": "On your estimates, recruitment covers its cost in every outcome with a positive chance, and brings a financial gain in at least one. Continuing without the investment adds no extra money in this comparison.",
+            "stayNoUpside": "Recruitment adds no financial upside in any outcome with a positive chance. Continuing without the investment avoids the modelled loss.",
+            "badGo": "Recruitment could use up all the financial capacity available to the club and its owners, or leave them with a shortfall. It fails the resource check under these estimates.",
+            "badStay": "Continuing without the investment fails the resource check. Recruitment passes it, but that is not a guarantee of practical safety.",
+            "bothBad": "Neither choice passes the resource check. Reconsider the proposed costs, consequences or available financial capacity.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for the calculation to establish a reliable preference."
+          },
+          "graph": {
+            "resourcesTitle": "How the club’s financial reserves change the decision",
+            "resourcesLabel": "Club's financial reserves",
+            "probabilityTitle": "How the chance of success changes the decision",
+            "probabilityLabel": "Chance this pays off",
+            "goRegion": "Investment favoured",
+            "stayRegion": "No investment favoured",
+            "scoreLabel": "Investment advantage (score)"
+          },
+          "outcomeLabels": [
+            "If we do really well",
+            "If things do not go to plan"
+          ],
+          "costAnswer": "q1",
+          "whyIntro": "The recruitment cost is {cost}. After subtracting it from your extra-income estimates:",
+          "whyContext": "You put the chance of success at {probability} and the club’s financial capacity at {reserves}. Continuing without the investment adds £0 in either scenario. The model assesses these gains and losses relative to that capacity.",
+          "additionalAssumptions": "This comparison uses the costs and extra income you entered over three years. Continuing without investment means no incremental financial change. Financing and repayment costs must already be included in your estimates. The calculation does not predict sporting results or value sporting glory."
         }
       }
     },

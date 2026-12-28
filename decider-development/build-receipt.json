@@ -1,9 +1,9 @@
 {
-  "release": "1.23.0-rc.1",
+  "release": "results-prototype-1",
   "environment": "staging",
-  "libraryVersion": "editorial-master-04",
+  "libraryVersion": "editorial-results-prototype-1",
   "marketingVersion": "marketing-frontpage-02",
-  "cacheVersion": "19a2a1cb901c87a5",
+  "cacheVersion": "b4bdc48b8dbc5ef4",
   "files": [
     "catalog.js",
     "classic/index.html",
@@ -21,7 +21,7 @@
     "icon-maskable.png",
     "index.html",
     "information.a17c931e4b86.js",
-    "instrument.975666a27394.js",
+    "instrument.28a38d913143.js",
     "instrument.b3dd6765b8d4.css",
     "manifest.webmanifest",
     "marketing.985cd3064474.js",
@@ -31,13 +31,15 @@
     "offline.c6cdea62d712.js",
     "precision.da96ebac7d60.js",
     "presentation.52b759fd6eda.js",
+    "results.0a57bbd866f2.js",
+    "results.10024cbb16b4.css",
     "settings.505b41965d62.js",
     "style.4ec06b51bac1.css",
     "sw.js"
   ],
   "renamed": {
     "model.js": "model.497fcb50bc74.js",
-    "instrument.js": "instrument.975666a27394.js",
+    "instrument.js": "instrument.28a38d913143.js",
     "instrument.css": "instrument.b3dd6765b8d4.css",
     "offline.js": "offline.c6cdea62d712.js",
     "presentation.js": "presentation.52b759fd6eda.js",
@@ -46,6 +48,8 @@
     "marketing.js": "marketing.985cd3064474.js",
     "information.js": "information.a17c931e4b86.js",
     "contact.js": "contact.9d9d3565ed2d.js",
-    "settings.js": "settings.505b41965d62.js"
+    "settings.js": "settings.505b41965d62.js",
+    "results.js": "results.0a57bbd866f2.js",
+    "results.css": "results.10024cbb16b4.css"
   }
 }
