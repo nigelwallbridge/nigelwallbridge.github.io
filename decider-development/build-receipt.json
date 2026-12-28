@@ -3,7 +3,7 @@
   "environment": "staging",
   "libraryVersion": "editorial-results-prototype-1",
   "marketingVersion": "marketing-frontpage-02",
-  "cacheVersion": "b4bdc48b8dbc5ef4",
+  "cacheVersion": "c1ffa074725d62c4",
   "files": [
     "catalog.js",
     "classic/index.html",
