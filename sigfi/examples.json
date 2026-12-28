@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "editorial-master-04",
+  "version": "editorial-master-05",
   "sourceDraft": 3,
-  "release": "1.22.0",
+  "release": "1.24.0",
   "order": [
     "get-married",
     "football-recruitment",
@@ -199,6 +199,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 1
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Get married",
+          "stayLabel": "Remain unmarried",
+          "reasons": {
+            "go": "Your estimates of life together, possible disappointment and emotional resilience favour “Get married”.",
+            "stay": "Your estimates of life together, possible disappointment and emotional resilience favour “Remain unmarried”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "life together, possible disappointment and emotional resilience",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "q5": {
+                "label": "What are the chances married life would go well",
+                "title": "How this chance changes the decision"
+              },
+              "q6": {
+                "label": "What are the chances our relationship would flourish without marriage",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Mutual consent is essential; neither partner’s welfare is represented by the other’s score."
+          ]
         }
       }
     },
@@ -324,6 +361,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 2
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Make the investment",
+          "stayLabel": "Don't make the investment",
+          "reasons": {
+            "go": "On your estimates, the potential financial rewards of recruiting better players justify the financial risk to the club under the model.",
+            "stay": "On your estimates, the potential financial rewards of recruiting better players do not justify the financial risk to the club.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "recruitment costs, stronger results and the club’s ability to absorb losses",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Club's financial reserves",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Club's financial reserves",
+                "title": "How club's financial reserves change this decision"
+              },
+              "q4": {
+                "label": "Chance recruitment pays off",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Illustrative club; financial survival only, not sporting glory. Baseline no incremental change."
+          ]
         }
       }
     },
@@ -493,6 +563,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 3
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Replace the employee with AI",
+          "stayLabel": "Keep the employee",
+          "reasons": {
+            "go": "Your estimates of staff replacement, efficiency gains and the company’s financial exposure favour “Replace the employee with AI”.",
+            "stay": "Your estimates of staff replacement, efficiency gains and the company’s financial exposure favour “Keep the employee”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "staff replacement, efficiency gains and the company’s financial exposure",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Company's financial capacity",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Company's financial capacity",
+                "title": "How company's financial capacity change this decision"
+              },
+              "q3": {
+                "label": "What are the chances the AI will do the job well",
+                "title": "How this chance changes the decision"
+              },
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Excludes retraining and augmentation; owner feelings do not represent employee welfare or legal obligations."
+          ]
         }
       }
     },
@@ -665,6 +772,47 @@
         "editorialSource": {
           "draft": 3,
           "number": 4
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Speak out",
+          "stayLabel": "Keep quiet",
+          "reasons": {
+            "go": "Your estimates of speaking out, possible job loss and the emotional consequences of keeping quiet favour “Speak out”.",
+            "stay": "Your estimates of speaking out, possible job loss and the emotional consequences of keeping quiet favour “Keep quiet”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "speaking out, possible job loss and the emotional consequences of keeping quiet",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "q5": {
+                "label": "Chance of losing my job",
+                "title": "How this chance changes the decision"
+              },
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "q1": {
+                "label": "Chance speaking out puts things right",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Personal utility only; no assessment of reporting duties or harm to others. Silence assumed financially neutral."
+          ]
         }
       }
     },
@@ -833,6 +981,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 5
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Buy the dress",
+          "stayLabel": "Leave the dress",
+          "reasons": {
+            "go": "Your estimates of the cost of the dress and how owning or leaving it would feel favour “Buy the dress”.",
+            "stay": "Your estimates of the cost of the dress and how owning or leaving it would feel favour “Leave the dress”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "the cost of the dress and how owning or leaving it would feel",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "P": {
+                "label": "How likely am I to enjoy wearing it",
+                "title": "How this chance changes the decision"
+              },
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "These are illustrative assumptions, not measured preferences."
+          ]
         }
       },
       "normal": {
@@ -1000,7 +1185,44 @@
             },
             "note": "Reduce financial reserves from £500 to £100."
           }
-        ]
+        ],
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Buy the dress",
+          "stayLabel": "Leave the dress",
+          "reasons": {
+            "go": "Your estimates of the cost of the dress and how owning or leaving it would feel favour “Buy the dress”.",
+            "stay": "Your estimates of the cost of the dress and how owning or leaving it would feel favour “Leave the dress”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "the cost of the dress and how owning or leaving it would feel",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "P": {
+                "label": "How likely am I to enjoy wearing it",
+                "title": "How this chance changes the decision"
+              },
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "These are illustrative assumptions, not measured preferences."
+          ]
+        }
       }
     },
     "defend-democracy": {
@@ -1150,6 +1372,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 6
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Support intervention",
+          "stayLabel": "Oppose intervention",
+          "reasons": {
+            "go": "In this illustration, your estimates of the consequences of defending democracy or declining to fight favour “Support intervention”.",
+            "stay": "In this illustration, your estimates of the consequences of defending democracy or declining to fight favour “Oppose intervention”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "the consequences of defending democracy or declining to fight",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "q5": {
+                "label": "What chance do I assign to democracy being protected with intervention",
+                "title": "How this chance changes the decision"
+              },
+              "q6": {
+                "label": "What chance do I assign to democracy being protected without intervention",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Hypothetical assumptions only; no policy recommendation. Human lives, international law, diplomacy and collective welfare cannot be reduced to one citizen’s feelings."
+          ]
         }
       }
     },
@@ -1337,6 +1596,47 @@
         "editorialSource": {
           "draft": 3,
           "number": 7
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Have a child",
+          "stayLabel": "Remain childless",
+          "reasons": {
+            "go": "Your estimates of parenthood, possible difficulties and life without a child favour “Have a child”.",
+            "stay": "Your estimates of parenthood, possible difficulties and life without a child favour “Remain childless”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "parenthood, possible difficulties and life without a child",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "q3": {
+                "label": "What are the chances I'll really enjoy being a parent",
+                "title": "How this chance changes the decision"
+              },
+              "q6": {
+                "label": "What are the chances I'll regret not having a child",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Different financial and emotional horizons; partner consent and future child welfare are not represented. Not reproductive advice."
+          ]
         }
       }
     },
@@ -1450,6 +1750,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 8
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Invest in the new technology",
+          "stayLabel": "Continue the existing business plan",
+          "reasons": {
+            "go": "Your estimates of technology investment, possible growth and the company’s financial exposure favour “Invest in the new technology”.",
+            "stay": "Your estimates of technology investment, possible growth and the company’s financial exposure favour “Continue the existing business plan”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "technology investment, possible growth and the company’s financial exposure",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Company's financial capacity",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Company's financial capacity",
+                "title": "How company's financial capacity change this decision"
+              },
+              "q3": {
+                "label": "What are the chances it succeeds",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Net incremental cash after development and commercialisation costs; staged investment excluded."
+          ]
         }
       }
     },
@@ -1615,6 +1948,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 9
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Retire now",
+          "stayLabel": "Work for another three years",
+          "reasons": {
+            "go": "Your estimates of retirement income, its cost and how retirement would feel favour “Retire now”.",
+            "stay": "Your estimates of retirement income, its cost and how retirement would feel favour “Work for another three years”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "retirement income, its cost and how retirement would feel",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "q6": {
+                "label": "What are the chances retirement would suit me",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Pension, tax and long-term affordability need separate verification; emotional scores exclude financial effects."
+          ]
         }
       }
     },
@@ -1765,6 +2135,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 10
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Increase immigration",
+          "stayLabel": "Keep the policy unchanged",
+          "reasons": {
+            "go": "In this illustration, your estimates of the possible consequences of immigration policy favour “Increase immigration”.",
+            "stay": "In this illustration, your estimates of the possible consequences of immigration policy favour “Keep the policy unchanged”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "the possible consequences of immigration policy",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "q5": {
+                "label": "What chance do I assign to good outcomes with increased immigration",
+                "title": "How this chance changes the decision"
+              },
+              "q6": {
+                "label": "What chance do I assign to good outcomes under unchanged policy",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Hypothetical policy scenarios, not forecasts or voting advice; migrant rights, distributional effects and public evidence require separate consideration."
+          ]
         }
       }
     },
@@ -1944,6 +2351,41 @@
         "editorialSource": {
           "draft": 3,
           "number": 11
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Buy the ticket",
+          "stayLabel": "Keep your money",
+          "reasons": {
+            "go": "Your estimates of ticket cost, the chance of a prize and enjoyment of playing favour “Buy the ticket”.",
+            "stay": "Your estimates of ticket cost, the chance of a prize and enjoyment of playing favour “Keep your money”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "ticket cost, the chance of a prize and enjoyment of playing",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "P": {
+                "label": "Chance of winning",
+                "title": "How this chance changes the decision"
+              },
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              }
+            }
+          },
+          "displayLimitations": []
         }
       }
     },
@@ -2094,6 +2536,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 12
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Leave the estate to charity",
+          "stayLabel": "Leave the estate to my children",
+          "reasons": {
+            "go": "Your estimates of the emotional consequences of leaving an inheritance to children or charity favour “Leave the estate to charity”.",
+            "stay": "Your estimates of the emotional consequences of leaving an inheritance to children or charity favour “Leave the estate to my children”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "the emotional consequences of leaving an inheritance to children or charity",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "q5": {
+                "label": "What are the chances the charity would use it well",
+                "title": "How this chance changes the decision"
+              },
+              "q6": {
+                "label": "What are the chances my children would use it well",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Present feelings about anticipated legacy, not posthumous utility; dependants, tax and legal obligations excluded."
+          ]
         }
       }
     },
@@ -2244,6 +2723,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 13
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Encourage AI as a learning aid",
+          "stayLabel": "Continue without AI",
+          "reasons": {
+            "go": "Your estimates of AI-assisted schoolwork and the consequences for the children favour “Encourage AI as a learning aid”.",
+            "stay": "Your estimates of AI-assisted schoolwork and the consequences for the children favour “Continue without AI”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "AI-assisted schoolwork and the consequences for the children",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "q5": {
+                "label": "What are the chances AI would improve learning",
+                "title": "How this chance changes the decision"
+              },
+              "q6": {
+                "label": "What are the chances learning would go well without AI",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Parent perspective, not a measure of child learning; school rules, age and privacy matter."
+          ]
         }
       }
     },
@@ -2368,6 +2884,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 14
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Sell the company now",
+          "stayLabel": "Retain ownership",
+          "reasons": {
+            "go": "Your estimates of sale proceeds compared with the possible value of keeping the business favour “Sell the company now”.",
+            "stay": "Your estimates of sale proceeds compared with the possible value of keeping the business favour “Retain ownership”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "sale proceeds compared with the possible value of keeping the business",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Company's financial capacity",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Company's financial capacity",
+                "title": "How company's financial capacity change this decision"
+              },
+              "q4": {
+                "label": "What are the chances business goes well",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "All values on a common present-value basis, net of tax and liabilities; nonfinancial identity excluded."
+          ]
         }
       }
     },
@@ -2491,6 +3040,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 15
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Tell my friend privately",
+          "stayLabel": "Stay silent",
+          "reasons": {
+            "go": "Your estimates of speaking honestly to a friend and the possible effect on the friendship favour “Tell my friend privately”.",
+            "stay": "Your estimates of speaking honestly to a friend and the possible effect on the friendship favour “Stay silent”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "speaking honestly to a friend and the possible effect on the friendship",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "q4": {
+                "label": "What are the chances telling them would help",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Verify facts and consider safety, privacy and the friend’s wishes; no assumption that disclosure is always appropriate."
+          ]
         }
       }
     },
@@ -2604,6 +3186,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 16
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Invest in broader recruitment",
+          "stayLabel": "Maintain current practice",
+          "reasons": {
+            "go": "Your estimates of workforce diversity, commercial benefits and possible costs favour “Invest in broader recruitment”.",
+            "stay": "Your estimates of workforce diversity, commercial benefits and possible costs favour “Maintain current practice”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "workforce diversity, commercial benefits and possible costs",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Company's financial capacity",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Company's financial capacity",
+                "title": "How company's financial capacity change this decision"
+              },
+              "q3": {
+                "label": "What are the chances it delivers the intended benefits",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "No assumption that demographic identity determines ability; equal opportunity and legal duties are not contingent on financial returns."
+          ]
         }
       }
     },
@@ -2717,6 +3332,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 17
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Buy the home",
+          "stayLabel": "Rent an equivalent home",
+          "reasons": {
+            "go": "Your estimates of housing costs and possible gains from home ownership favour “Buy the home”.",
+            "stay": "Your estimates of housing costs and possible gains from home ownership favour “Rent an equivalent home”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "housing costs and possible gains from home ownership",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "q3": {
+                "label": "What are the chances of the favourable housing market",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Include sale value, deposit opportunity cost, mortgage interest, maintenance, taxes and rent on comparable basis; liquidity and housing security excluded."
+          ]
         }
       }
     },
@@ -2861,6 +3509,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 18
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Delegate my decisions to AI",
+          "stayLabel": "Retain responsibility for my decisions",
+          "reasons": {
+            "go": "Your estimates of decision outcomes and the ability to understand and defend the reasoning favour “Delegate my decisions to AI”.",
+            "stay": "Your estimates of decision outcomes and the ability to understand and defend the reasoning favour “Retain responsibility for my decisions”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "decision outcomes and the ability to understand and defend the reasoning",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "q3": {
+                "label": "Chance AI makes a good decision",
+                "title": "How this chance changes the decision"
+              },
+              "q6": {
+                "label": "Chance I make a good decision",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Understanding and defending decisions has utility independent of outcomes. AI is not necessarily opaque, nor human reasoning necessarily transparent. Good decisions and good outcomes differ;, distinction to clarify in implementation."
+          ]
         }
       }
     },
@@ -3003,6 +3688,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 19
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Invest in the runway expansion",
+          "stayLabel": "Keep the existing airport",
+          "reasons": {
+            "go": "Your estimates of airport expansion costs and the possible financial returns favour “Invest in the runway expansion”.",
+            "stay": "Your estimates of airport expansion costs and the possible financial returns favour “Keep the existing airport”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "airport expansion costs and the possible financial returns",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "P": {
+                "label": "How likely are conditions to support expansion",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "This is a financial comparison from the stated decision-maker’s perspective. It is not a complete environmental, legal or distributive public-policy assessment; the project figures remain illustrative."
+          ]
         }
       }
     },
@@ -3178,6 +3896,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 20
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Pursue my dream",
+          "stayLabel": "Stay in my current career",
+          "reasons": {
+            "go": "Your estimates of pursuing a dream, financial consequences and personal satisfaction favour “Pursue my dream”.",
+            "stay": "Your estimates of pursuing a dream, financial consequences and personal satisfaction favour “Stay in my current career”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "pursuing a dream, financial consequences and personal satisfaction",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "q3": {
+                "label": "What are the chances it works out",
+                "title": "How this chance changes the decision"
+              },
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Net financial changes relative to staying; dependants and irreversible commitments need separate consideration."
+          ]
         }
       }
     },
@@ -3328,6 +4083,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 21
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Join the trial",
+          "stayLabel": "Receive usual care",
+          "reasons": {
+            "go": "In this illustration, your estimates of the personal consequences of participating in the medical trial favour “Join the trial”.",
+            "stay": "In this illustration, your estimates of the personal consequences of participating in the medical trial favour “Receive usual care”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "the personal consequences of participating in the medical trial",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "q5": {
+                "label": "What chance of benefit has my clinical team discussed for the trial pathway",
+                "title": "How this chance changes the decision"
+              },
+              "q6": {
+                "label": "What chance of benefit has my clinical team discussed for usual care",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Illustrative values are not clinical estimates. Randomisation, placebo, adverse events and eligibility require clinician discussion; no treatment recommendation."
+          ]
         }
       }
     },
@@ -3490,6 +4282,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 22
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Lend the money",
+          "stayLabel": "Decline the loan",
+          "reasons": {
+            "go": "Your estimates of repayment, possible financial loss and feelings about helping a brother favour “Lend the money”.",
+            "stay": "Your estimates of repayment, possible financial loss and feelings about helping a brother favour “Decline the loan”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "repayment, possible financial loss and feelings about helping a brother",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "q2": {
+                "label": "What are the chances he repays me in full",
+                "title": "How this chance changes the decision"
+              },
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Interest-free loan; full repayment or none; liquidity during loan and partial repayment omitted."
+          ]
         }
       }
     },
@@ -3617,6 +4446,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 23
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Close the factory",
+          "stayLabel": "Attempt a turnaround",
+          "reasons": {
+            "go": "Your estimates of continuing or closing the factory and their financial consequences favour “Close the factory”.",
+            "stay": "Your estimates of continuing or closing the factory and their financial consequences favour “Attempt a turnaround”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "continuing or closing the factory and their financial consequences",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Company's financial capacity",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Company's financial capacity",
+                "title": "How company's financial capacity change this decision"
+              },
+              "q4": {
+                "label": "What are the chances of a successful turnaround",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Include closure, redundancy and transition costs; employee welfare, consultation and legal obligations remain separate."
+          ]
         }
       }
     },
@@ -3782,6 +4644,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 24
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Avoid leisure flights",
+          "stayLabel": "Continue flying",
+          "reasons": {
+            "go": "Your estimates of the emotional consequences of flying or stopping favour “Avoid leisure flights”.",
+            "stay": "Your estimates of the emotional consequences of flying or stopping favour “Continue flying”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "the emotional consequences of flying or stopping",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "q6": {
+                "label": "What are the chances alternative travel would suit me",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Emotional scores include environmental concern, not monetary cost; actual emissions and accessibility require separate assessment."
+          ]
         }
       }
     },
@@ -3916,6 +4815,37 @@
         "editorialSource": {
           "draft": 3,
           "number": 25
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Ask them out",
+          "stayLabel": "Do not ask this time",
+          "reasons": {
+            "go": "Your estimates of the possible response to an invitation and the feelings involved favour “Ask them out”.",
+            "stay": "Your estimates of the possible response to an invitation and the feelings involved favour “Do not ask this time”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "the possible response to an invitation and the feelings involved",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "P": {
+                "label": "How likely are they to say yes",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": []
         }
       }
     },
@@ -4029,6 +4959,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 26
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Fund the programme",
+          "stayLabel": "Retain funds for other work",
+          "reasons": {
+            "go": "Your estimates of research costs, possible discoveries and the fund’s ability to absorb losses favour “Fund the programme”.",
+            "stay": "Your estimates of research costs, possible discoveries and the fund’s ability to absorb losses favour “Retain funds for other work”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "research costs, possible discoveries and the fund’s ability to absorb losses",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Fund's financial capacity",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Fund's financial capacity",
+                "title": "How fund's financial capacity change this decision"
+              },
+              "q3": {
+                "label": "What are the chances of success",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Financial return only; basic science, knowledge spillovers and opportunity cost of alternative research not fully represented."
+          ]
         }
       }
     },
@@ -4152,6 +5115,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 27
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Publish the story",
+          "stayLabel": "Withhold the story",
+          "reasons": {
+            "go": "Your estimates of publishing the story, possible consequences and emotional resilience favour “Publish the story”.",
+            "stay": "Your estimates of publishing the story, possible consequences and emotional resilience favour “Withhold the story”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "publishing the story, possible consequences and emotional resilience",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "q4": {
+                "label": "What are the chances publication would serve the public interest without unjustified harm",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Verification, proportionality, right of reply, privacy and legal review are prerequisites, not tradeable emotional scores."
+          ]
         }
       }
     },
@@ -4325,6 +5321,44 @@
         "editorialSource": {
           "draft": 3,
           "number": 28
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Take the higher-paying job",
+          "stayLabel": "Stay in my current job",
+          "reasons": {
+            "go": "Your estimates of higher pay and the possibility of a less enjoyable job favour “Take the higher-paying job”.",
+            "stay": "Your estimates of higher pay and the possibility of a less enjoyable job favour “Stay in my current job”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "higher pay and the possibility of a less enjoyable job",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "P": {
+                "label": "How likely am I to enjoy the new job",
+                "title": "How this chance changes the decision"
+              },
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Pay is the net extra annual amount after tax and extra costs, not the total salary. The job and extra pay continue for the full year even if it is unenjoyable; early departure, unemployment, variable bonuses and pay changes are not modelled.",
+            "Staying has one known emotional outcome, +2, and no incremental cash change. Emotional scores exclude income already counted. Equal 50:50 weights are configurable per example; no new weight control is introduced."
+          ]
         }
       }
     },
@@ -4475,6 +5509,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 29
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Adopt the security measure",
+          "stayLabel": "Retain existing protections",
+          "reasons": {
+            "go": "In this illustration, your estimates of the possible consequences for freedom and security favour “Adopt the security measure”.",
+            "stay": "In this illustration, your estimates of the possible consequences for freedom and security favour “Retain existing protections”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "the possible consequences for freedom and security",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "q5": {
+                "label": "What chance do I assign to improved security with the measure",
+                "title": "How this chance changes the decision"
+              },
+              "q6": {
+                "label": "What chance do I assign to adequate security without it",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Hypothetical personal perspective, not policy advice; rights, proportionality, evidence and unequal effects require independent scrutiny."
+          ]
         }
       }
     },
@@ -4646,6 +5717,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 30
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Replace your car",
+          "stayLabel": "Repair your current car",
+          "reasons": {
+            "go": "Your estimates of replacement costs, repairs and the two chances of a trouble-free year favour “Replace your car”.",
+            "stay": "Your estimates of replacement costs, repairs and the two chances of a trouble-free year favour “Repair your current car”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "replacement costs, repairs and the two chances of a trouble-free year",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "P": {
+                "label": "How likely is a trouble-free year with the replacement",
+                "title": "How this chance changes the decision"
+              },
+              "Q": {
+                "label": "How likely is a trouble-free year after repairing my old car",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Net cash costs within twelve months; count sale proceeds only if a sale happens within the period. Asset values and timing of bills are not separately modelled."
+          ]
         }
       }
     },
@@ -4811,6 +5919,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 31
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Reduce work to provide care",
+          "stayLabel": "Keep my current work hours",
+          "reasons": {
+            "go": "Your estimates of caring for a mother and the possible effect on working life favour “Reduce work to provide care”.",
+            "stay": "Your estimates of caring for a mother and the possible effect on working life favour “Keep my current work hours”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "caring for a mother and the possible effect on working life",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "q6": {
+                "label": "What are the chances the care arrangement would work well",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Mother’s preferences, care quality, respite and other carers must be considered separately."
+          ]
         }
       }
     },
@@ -4924,6 +6069,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 32
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Recruit for complementary approaches",
+          "stayLabel": "Keep existing recruitment criteria",
+          "reasons": {
+            "go": "Your estimates of recruitment costs and the commercial effect of different thinking favour “Recruit for complementary approaches”.",
+            "stay": "Your estimates of recruitment costs and the commercial effect of different thinking favour “Keep existing recruitment criteria”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "recruitment costs and the commercial effect of different thinking",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Company's financial capacity",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Company's financial capacity",
+                "title": "How company's financial capacity change this decision"
+              },
+              "q3": {
+                "label": "What are the chances the approach works well",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Assess job-relevant skills and actual collaboration; avoid stereotypes and account for recruitment and integration costs."
+          ]
         }
       }
     },
@@ -5048,6 +6226,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 33
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Accept the firm cash offer",
+          "stayLabel": "Wait for another offer",
+          "reasons": {
+            "go": "Your estimates of the cash offer and the uncertain alternative sale proceeds favour “Accept the firm cash offer”.",
+            "stay": "Your estimates of the cash offer and the uncertain alternative sale proceeds favour “Wait for another offer”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "the cash offer and the uncertain alternative sale proceeds",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "q4": {
+                "label": "What are the chances waiting pays off",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Net proceeds after holding costs, fees and debt; assume firm offer completes and later sale occurs within horizon."
+          ]
         }
       }
     },
@@ -5184,6 +6395,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 34
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Invest in the nuclear project",
+          "stayLabel": "Keep the existing investments",
+          "reasons": {
+            "go": "Your estimates of construction costs, possible returns and available financial capacity favour “Invest in the nuclear project”.",
+            "stay": "Your estimates of construction costs, possible returns and available financial capacity favour “Keep the existing investments”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "construction costs, possible returns and available financial capacity",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "P": {
+                "label": "How likely are conditions to support the project",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "This is a financial comparison from the stated decision-maker’s perspective. It is not a complete environmental, legal or distributive public-policy assessment; the project figures remain illustrative."
+          ]
         }
       }
     },
@@ -5379,6 +6623,44 @@
         "editorialSource": {
           "draft": 3,
           "number": 35
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Take the solo trip",
+          "stayLabel": "Stay home",
+          "reasons": {
+            "go": "Your estimates of holiday cost and how travelling alone might feel favour “Take the solo trip”.",
+            "stay": "Your estimates of holiday cost and how travelling alone might feel favour “Stay home”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "holiday cost and how travelling alone might feel",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "P": {
+                "label": "How likely is travelling alone to suit me",
+                "title": "How this chance changes the decision"
+              },
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "The whole extra cost is paid in either trip outcome. No cancellation, refund, lost earnings or unbudgeted emergency is assumed. Assess these separately if relevant.",
+            "Emotional answers exclude cash already counted. The period explicitly starts at booking. Equal 50:50 weights are illustrative, not measured personal priorities."
+          ]
         }
       }
     },
@@ -5511,6 +6793,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 36
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Continue sales",
+          "stayLabel": "Suspend sales pending investigation",
+          "reasons": {
+            "go": "In this illustration, your estimates of profit, possible harm and the company’s financial exposure favour “Continue sales”.",
+            "stay": "In this illustration, your estimates of profit, possible harm and the company’s financial exposure favour “Suspend sales pending investigation”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "profit, possible harm and the company’s financial exposure",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Company's financial capacity",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Company's financial capacity",
+                "title": "How company's financial capacity change this decision"
+              },
+              "q4": {
+                "label": "What are the chances concerns prove unfounded",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Financial exposure only, not permission to expose people to harm. Safety duties, reporting, recall and independent review take precedence."
+          ]
         }
       }
     },
@@ -5638,6 +6953,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 37
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Accept the settlement",
+          "stayLabel": "Go to trial",
+          "reasons": {
+            "go": "Your estimates of settlement proceeds compared with the possible trial outcomes favour “Accept the settlement”.",
+            "stay": "Your estimates of settlement proceeds compared with the possible trial outcomes favour “Go to trial”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "settlement proceeds compared with the possible trial outcomes",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "q4": {
+                "label": "What are the chances of winning according to my legal advice",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Include legal costs, enforceability and time discount; no legal advice or prediction of actual case."
+          ]
         }
       }
     },
@@ -5772,6 +7120,37 @@
         "editorialSource": {
           "draft": 3,
           "number": 38
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Hire your first employee",
+          "stayLabel": "Keep working solo",
+          "reasons": {
+            "go": "Your estimates of employment costs and the potential gains from hiring favour “Hire your first employee”.",
+            "stay": "Your estimates of employment costs and the potential gains from hiring favour “Keep working solo”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "employment costs and the potential gains from hiring",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "P": {
+                "label": "How likely is my business to grow",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": []
         }
       },
       "extended": {
@@ -5912,7 +7291,42 @@
             },
             "note": "Reduce starting resources to £15,000."
           }
-        ]
+        ],
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Hire your first employee",
+          "stayLabel": "Keep working solo",
+          "reasons": {
+            "go": "Your estimates of employment costs and the potential gains from hiring favour “Hire your first employee”.",
+            "stay": "Your estimates of employment costs and the potential gains from hiring favour “Keep working solo”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "employment costs and the potential gains from hiring",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "P": {
+                "label": "How likely is my business to grow if I hire someone",
+                "title": "How this chance changes the decision"
+              },
+              "Q": {
+                "label": "How likely is my business to grow if I keep working solo",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": []
+        }
       }
     },
     "school-taxes": {
@@ -6077,6 +7491,43 @@
         "editorialSource": {
           "draft": 3,
           "number": 39
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Support the tax increase",
+          "stayLabel": "Keep taxes unchanged",
+          "reasons": {
+            "go": "In this illustration, your estimates of tax costs and possible benefits for local schools favour “Support the tax increase”.",
+            "stay": "In this illustration, your estimates of tax costs and possible benefits for local schools favour “Keep taxes unchanged”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "tax costs and possible benefits for local schools",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "q6": {
+                "label": "What chance do I assign to the intended improvements",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Illustrative household perspective only; no voting recommendation. Educational evidence, distribution and other taxpayers’ welfare are separate."
+          ]
         }
       }
     },
@@ -6211,6 +7662,37 @@
         "editorialSource": {
           "draft": 3,
           "number": 40
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Move to the new city",
+          "stayLabel": "Stay where you are",
+          "reasons": {
+            "go": "Your estimates of moving costs and the emotional consequences of a new city favour “Move to the new city”.",
+            "stay": "Your estimates of moving costs and the emotional consequences of a new city favour “Stay where you are”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "moving costs and the emotional consequences of a new city",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "P": {
+                "label": "How likely is life in the new city to suit me",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": []
         }
       }
     },
@@ -6334,6 +7816,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 41
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Grant exclusivity",
+          "stayLabel": "Continue selling to multiple customers",
+          "reasons": {
+            "go": "Your estimates of exclusivity terms, commercial benefits and possible lost business favour “Grant exclusivity”.",
+            "stay": "Your estimates of exclusivity terms, commercial benefits and possible lost business favour “Continue selling to multiple customers”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "exclusivity terms, commercial benefits and possible lost business",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Company's financial capacity",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Company's financial capacity",
+                "title": "How company's financial capacity change this decision"
+              },
+              "q4": {
+                "label": "What are the chances the exclusive agreement goes well",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "Common present-value basis; include lost sales, concentration risk, contractual minimums and exit terms."
+          ]
         }
       }
     },
@@ -6468,6 +7983,37 @@
         "editorialSource": {
           "draft": 3,
           "number": 42
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Have the conversation",
+          "stayLabel": "Hold off on this conversation",
+          "reasons": {
+            "go": "Your estimates of having the conversation and the feelings that may follow favour “Have the conversation”.",
+            "stay": "Your estimates of having the conversation and the feelings that may follow favour “Hold off on this conversation”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "having the conversation and the feelings that may follow",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "happiness.resources": {
+                "label": "Emotional reserves",
+                "title": "How emotional reserves change this decision"
+              },
+              "P": {
+                "label": "How likely is my friend to listen",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": []
         }
       }
     },
@@ -6616,6 +8162,39 @@
         "editorialSource": {
           "draft": 3,
           "number": 43
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Build the flood defences",
+          "stayLabel": "Keep the current protection",
+          "reasons": {
+            "go": "Your estimates of the cost of flood defences and the losses they might prevent favour “Build the flood defences”.",
+            "stay": "Your estimates of the cost of flood defences and the losses they might prevent favour “Keep the current protection”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "the cost of flood defences and the losses they might prevent",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "P": {
+                "label": "How likely is a damaging flood during this period",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": [
+            "This is a financial comparison from the stated decision-maker’s perspective. It is not a complete environmental, legal or distributive public-policy assessment; the project figures remain illustrative."
+          ]
         }
       }
     },
@@ -6731,6 +8310,37 @@
         "editorialSource": {
           "draft": 3,
           "number": 44
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Take the course",
+          "stayLabel": "Skip the course",
+          "reasons": {
+            "go": "Your estimates of course costs and the chances of a better-paid job favour “Take the course”.",
+            "stay": "Your estimates of course costs and the chances of a better-paid job favour “Skip the course”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "course costs and the chances of a better-paid job",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "P": {
+                "label": "How likely am I to get the better-paid job",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": []
         }
       },
       "extended": {
@@ -6874,7 +8484,42 @@
             },
             "note": "Increase the chance of a better job without training to 35%."
           }
-        ]
+        ],
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Take the course",
+          "stayLabel": "Skip the course",
+          "reasons": {
+            "go": "Your estimates of course costs and the chances of a better-paid job favour “Take the course”.",
+            "stay": "Your estimates of course costs and the chances of a better-paid job favour “Skip the course”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "course costs and the chances of a better-paid job",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "P": {
+                "label": "How likely am I to get a better-paid job if I take the course",
+                "title": "How this chance changes the decision"
+              },
+              "Q": {
+                "label": "How likely am I to get a better-paid job if I do not take the course",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": []
+        }
       }
     },
     "refundable-booking": {
@@ -7007,6 +8652,37 @@
         "editorialSource": {
           "draft": 3,
           "number": 45
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Book the refundable option",
+          "stayLabel": "Book the non-refundable option",
+          "reasons": {
+            "go": "Your estimates of the booking premium and possible cancellation costs favour “Book the refundable option”.",
+            "stay": "Your estimates of the booking premium and possible cancellation costs favour “Book the non-refundable option”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "the booking premium and possible cancellation costs",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "P": {
+                "label": "How likely am I to make the trip",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": []
         }
       }
     },
@@ -7153,6 +8829,37 @@
         "editorialSource": {
           "draft": 3,
           "number": 46
+        },
+        "resultView": {
+          "version": 2,
+          "compactResult": true,
+          "adaptiveMoneySteps": true,
+          "goLabel": "Buy the extra cover",
+          "stayLabel": "Pay any eligible bill yourself",
+          "reasons": {
+            "go": "Your estimates of insurance cost and the financial consequences of phone damage favour “Buy the extra cover”.",
+            "stay": "Your estimates of insurance cost and the financial consequences of phone damage favour “Pay any eligible bill yourself”.",
+            "equal": "Neither choice comes out ahead under these estimates.",
+            "unresolved": "These estimates are too finely balanced for a reliable preference."
+          },
+          "context": "insurance cost and the financial consequences of phone damage",
+          "graph": {
+            "resourcesLabels": {
+              "money": "Money to fall back on",
+              "happiness": "Emotional reserves"
+            },
+            "axes": {
+              "money.resources": {
+                "label": "Money to fall back on",
+                "title": "How money to fall back on change this decision"
+              },
+              "P": {
+                "label": "How likely is my phone to avoid a covered fault",
+                "title": "How this chance changes the decision"
+              }
+            }
+          },
+          "displayLimitations": []
         }
       }
     }
