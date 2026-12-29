@@ -2,7 +2,7 @@
 
 | Release | Date | Source reference | Summary |
 |---|---|---|---|
-| 1.24.1-rc.1 | 2026-12-28 | Staging correction; exact commit in owner report | Football baseline C=D=q3, signed baseline slider, 80% probability sensitivity. Production unchanged pending owner approval. |
+| 1.24.1-rc.1 | 2026-12-29 | Staging correction; exact commit in owner report | Football baseline C=D=q3, signed baseline slider, 80% probability sensitivity. Production unchanged pending owner approval. |
 | 1.24.0 | 2026-12-28 | Exact staging and promotion commits in release report | Shared 46-example results, verified current-answer graph diagnostics, universal precise slider policy; original mathematics preserved. |
 | results-prototype-1 | 2026-12-27 | Exact staging commit in review report | Opt-in football results, current-answer switching diagnostics, graphs and adaptive monetary steps. Staging only. |
 | 1.23.0-rc.1 | 2026-12-27 | Reviewed dabfdad96f8daa86c5f39814b3fdb5d5999a1b86; promotion commit in production report | Owner-approved production promotion, integrated information/contact and legacy redirects. Previous 1.22.0 retained for rollback. |
