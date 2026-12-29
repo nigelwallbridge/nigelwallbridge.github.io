@@ -2,6 +2,7 @@
 
 | Release | Date | Source reference | Summary |
 |---|---|---|---|
+| 1.25.0-rc.1 | 2026-12-29 | This staging commit | First-six editorial revisions, reusable General Outcome and Starting Resource scales, configurable resource terminology, schema-compatible cache migration. Production remains 1.24.0. |
 | 1.24.1-rc.1 | 2026-12-29 | Staging correction; exact commit in owner report | Football baseline C=D=q3, signed baseline slider, 80% probability sensitivity. Production unchanged pending owner approval. |
 | 1.24.0 | 2026-12-28 | Exact staging and promotion commits in release report | Shared 46-example results, verified current-answer graph diagnostics, universal precise slider policy; original mathematics preserved. |
 | results-prototype-1 | 2026-12-27 | Exact staging commit in review report | Opt-in football results, current-answer switching diagnostics, graphs and adaptive monetary steps. Staging only. |

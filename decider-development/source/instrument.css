@@ -43,3 +43,6 @@ body:has(#launch-ribbon) header{display:grid;flex-direction:initial;align-items:
 
 
 body{grid-template-columns:minmax(0,1fr)}header,#app,#dock{min-width:0}header{grid-template-columns:minmax(0,1fr) auto}@media(max-width:699px){body:has(#launch-ribbon) .preview{left:18px;right:auto;top:8px}}
+
+/* Three reference anchors do not quantise the 51-position scale. */
+.ends.scale-three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px}.ends.scale-three span{max-width:none;min-width:0}.ends.scale-three span:nth-child(2){text-align:center}.ends.scale-three span:last-child{text-align:right}

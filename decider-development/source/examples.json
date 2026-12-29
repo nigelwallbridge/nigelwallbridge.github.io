@@ -1,8 +1,8 @@
 {
-  "schema": 1,
-  "version": "editorial-master-05-football-01",
+  "schema": 2,
+  "version": "editorial-master-06-scales-01",
   "sourceDraft": 3,
-  "release": "1.24.1-rc.1",
+  "release": "1.25.0-rc.1",
   "order": [
     "get-married",
     "football-recruitment",
@@ -98,7 +98,7 @@
           {
             "id": "q2",
             "answer": "q2",
-            "text": "And if marriage put our relationship under strain?",
+            "text": "But what if getting married put our relationship under strain?",
             "start": -18,
             "unit": "feeling",
             "help": "",
@@ -134,7 +134,7 @@
           {
             "id": "q5",
             "answer": "q5",
-            "text": "What are the chances married life would go well?",
+            "text": "What are the chances our marriage will be a success?",
             "start": 75,
             "unit": "percent",
             "help": "",
@@ -146,7 +146,7 @@
           {
             "id": "q6",
             "answer": "q6",
-            "text": "What are the chances our relationship would flourish without marriage?",
+            "text": "How likely are we to be happy together without getting married?",
             "start": 70,
             "unit": "percent",
             "help": "",
@@ -158,7 +158,7 @@
           {
             "id": "q7",
             "answer": "q7",
-            "text": "How emotionally resilient do I feel?",
+            "text": "How emotionally resilient do I feel right now?",
             "start": 30,
             "unit": "reserve",
             "help": "",
@@ -187,18 +187,19 @@
             "changes": {
               "q5": 25
             },
-            "note": "What are the chances married life would go well? Use 25%."
+            "note": "Set the chance our marriage will be a success to 25%, keeping every other current answer fixed."
           },
           {
             "changes": {
               "q5": 75
             },
-            "note": "What are the chances married life would go well? Use 75%."
+            "note": "Set the chance our marriage will be a success to 75%, keeping every other current answer fixed."
           }
         ],
         "editorialSource": {
-          "draft": 3,
-          "number": 1
+          "draft": 5,
+          "number": 1,
+          "reconciled": "1.25.0-rc.1"
         },
         "resultView": {
           "version": 2,
@@ -360,8 +361,9 @@
           }
         ],
         "editorialSource": {
-          "draft": 3,
-          "number": 2
+          "draft": 5,
+          "number": 2,
+          "reconciled": "1.25.0-rc.1"
         },
         "resultView": {
           "version": 2,
@@ -411,8 +413,8 @@
         "title": "Should I replace an employee with AI?",
         "category": "both",
         "defaultMode": "simplified",
-        "period": "Three years",
-        "story": "A loyal employee of ten years could be replaced by AI at lower cost. Business owner perspective; three years. Compare replacement with retention.",
+        "period": "Two years",
+        "story": "A loyal employee of three years could be replaced by AI at lower cost. Compare replacement with retention over two years, considering the company’s money and its effectiveness separately.",
         "go": "Replace the employee with AI",
         "stay": "Keep the employee",
         "importance": "Pretty important",
@@ -422,12 +424,13 @@
           "happiness": 0.5
         },
         "limitations": [
-          "Excludes retraining and augmentation; owner feelings do not represent employee welfare or legal obligations."
+          "Company effectiveness and cash are calculated separately, then combined with equal configured weights. These weights and subjective effectiveness scores are illustrative, not empirically calibrated.",
+          "Excludes retraining and augmentation. Company outcomes do not represent the employee’s welfare or legal obligations."
         ],
         "perspective": "The business owner",
         "defaults": {
           "q1": 120000,
-          "q2": 60000,
+          "q2": 30000,
           "q3": 70,
           "q4": 200000,
           "q5": -5,
@@ -439,7 +442,7 @@
           {
             "id": "q1",
             "answer": "q1",
-            "text": "If the AI works well, how much money could the company save?",
+            "text": "If the AI works, how much money could the company save?",
             "start": 120000,
             "unit": "money",
             "help": "",
@@ -451,8 +454,8 @@
           {
             "id": "q2",
             "answer": "q2",
-            "text": "And if it doesn't work out, how much could it cost the company?",
-            "start": 60000,
+            "text": "And if it doesn't work out, how much will it cost to get back to where we were?",
+            "start": 30000,
             "unit": "money",
             "help": "",
             "mapping": "M: B=−loss",
@@ -487,50 +490,54 @@
           {
             "id": "q5",
             "answer": "q5",
-            "text": "How would I feel about us letting the employee go if the AI works well?",
+            "text": "If the AI works well, what would letting the employee go mean for the company's effectiveness?",
             "start": -5,
             "unit": "feeling",
-            "help": "",
-            "mapping": "H: A",
+            "help": "Change relative to the company’s current effectiveness.",
+            "mapping": "Company effectiveness: A",
             "min": -25,
             "max": 25,
-            "step": 1
+            "step": 1,
+            "scale": "general-outcome"
           },
           {
             "id": "q6",
             "answer": "q6",
-            "text": "And if we've let them go and the AI doesn't work out?",
+            "text": "If we've let the employee go and the AI doesn't work out, what would that mean for the company's effectiveness?",
             "start": -20,
             "unit": "feeling",
-            "help": "",
-            "mapping": "H: B",
+            "help": "Change relative to the company’s current effectiveness.",
+            "mapping": "Company effectiveness: B",
             "min": -25,
             "max": 25,
-            "step": 1
+            "step": 1,
+            "scale": "general-outcome"
           },
           {
             "id": "q7",
             "answer": "q7",
-            "text": "How would I feel about keeping the employee?",
+            "text": "What would keeping the employee mean for the company's effectiveness?",
             "start": 5,
             "unit": "feeling",
-            "help": "",
-            "mapping": "H: C=D",
+            "help": "Change relative to the company’s current effectiveness.",
+            "mapping": "Company effectiveness: C=D",
             "min": -25,
             "max": 25,
-            "step": 1
+            "step": 1,
+            "scale": "general-outcome"
           },
           {
             "id": "q8",
             "answer": "q8",
-            "text": "How emotionally resilient do I feel at the moment?",
+            "text": "How effective is the company at the moment?",
             "start": 30,
             "unit": "reserve",
-            "help": "",
-            "mapping": "H: N",
+            "help": "The starting level against which the changes are assessed.",
+            "mapping": "Company effectiveness: N",
             "min": 1,
             "max": 50,
-            "step": 1
+            "step": 1,
+            "scale": "starting-resource"
           }
         ],
         "dimensions": {
@@ -568,8 +575,9 @@
           }
         ],
         "editorialSource": {
-          "draft": 3,
-          "number": 3
+          "draft": 5,
+          "number": 3,
+          "reconciled": "1.25.0-rc.1"
         },
         "resultView": {
           "version": 2,
@@ -578,35 +586,48 @@
           "goLabel": "Replace the employee with AI",
           "stayLabel": "Keep the employee",
           "reasons": {
-            "go": "Your estimates of staff replacement, efficiency gains and the company’s financial exposure favour “Replace the employee with AI”.",
-            "stay": "Your estimates of staff replacement, efficiency gains and the company’s financial exposure favour “Keep the employee”.",
+            "go": "Your estimates of cash savings, recovery costs and company effectiveness favour replacing the employee with AI under this model.",
+            "stay": "Your estimates of cash savings, recovery costs and company effectiveness favour keeping the employee under this model.",
             "equal": "Neither choice comes out ahead under these estimates.",
             "unresolved": "These estimates are too finely balanced for a reliable preference."
           },
-          "context": "staff replacement, efficiency gains and the company’s financial exposure",
+          "context": "cash savings, recovery costs and changes in company effectiveness",
           "graph": {
             "resourcesLabels": {
               "money": "Company's financial capacity",
-              "happiness": "Emotional reserves"
+              "happiness": "Starting company effectiveness"
             },
             "axes": {
               "money.resources": {
                 "label": "Company's financial capacity",
-                "title": "How company's financial capacity change this decision"
+                "title": "How the company's financial capacity changes this decision"
               },
               "q3": {
                 "label": "What are the chances the AI will do the job well",
                 "title": "How this chance changes the decision"
               },
               "happiness.resources": {
-                "label": "Emotional reserves",
-                "title": "How emotional reserves change this decision"
+                "label": "Starting company effectiveness",
+                "title": "How starting company effectiveness changes this decision"
               }
             }
           },
           "displayLimitations": [
-            "Excludes retraining and augmentation; owner feelings do not represent employee welfare or legal obligations."
+            "Company effectiveness and cash are calculated separately, then combined with equal configured weights. These weights and subjective effectiveness scores are illustrative, not empirically calibrated.",
+            "Excludes retraining and augmentation. Company outcomes do not represent the employee’s welfare or legal obligations."
           ]
+        },
+        "resources": {
+          "happiness": {
+            "id": "company-effectiveness",
+            "kind": "general",
+            "name": "Company effectiveness",
+            "startingLabel": "Starting company effectiveness",
+            "consequenceLabel": "Changes in company effectiveness",
+            "outcomeScale": "general-outcome",
+            "startingScale": "starting-resource",
+            "subjectiveNote": "Effectiveness assessments are subjective changes relative to the company’s current level, not calibrated performance measurements."
+          }
         }
       }
     },
@@ -777,8 +798,9 @@
           }
         ],
         "editorialSource": {
-          "draft": 3,
-          "number": 4
+          "draft": 5,
+          "number": 4,
+          "reconciled": "1.25.0-rc.1"
         },
         "resultView": {
           "version": 2,
@@ -986,8 +1008,9 @@
         ],
         "perspective": "Personal happiness choice",
         "editorialSource": {
-          "draft": 3,
-          "number": 5
+          "draft": 5,
+          "number": 5,
+          "reconciled": "1.25.0-rc.1"
         },
         "resultView": {
           "version": 2,
@@ -1229,6 +1252,11 @@
           "displayLimitations": [
             "These are illustrative assumptions, not measured preferences."
           ]
+        },
+        "editorialSource": {
+          "draft": 5,
+          "number": 5,
+          "reconciled": "1.25.0-rc.1"
         }
       }
     },
@@ -1239,10 +1267,10 @@
         "title": "Is it worth fighting a war to defend democracy?",
         "category": "happiness",
         "defaultMode": "extended",
-        "period": "5 years",
-        "story": "A citizen considers the personal emotional consequences of supporting or opposing military intervention to defend democratic institutions. Horizon: 5 years. Perspective: citizen (personal perspective).",
-        "go": "Support intervention",
-        "stay": "Oppose intervention",
+        "period": "",
+        "story": "Compare military intervention with protecting democracy without military intervention. Assess changes in democratic strength worldwide relative to its current level. No particular conflict or time horizon is assumed.",
+        "go": "Military intervention",
+        "stay": "No military intervention",
         "importance": "Pretty important",
         "currency": "GBP",
         "weights": {
@@ -1250,9 +1278,11 @@
           "happiness": 0.5
         },
         "limitations": [
-          "Hypothetical assumptions only; no policy recommendation. Human lives, international law, diplomacy and collective welfare cannot be reduced to one citizen’s feelings."
+          "These subjective assessments describe global democratic strength and are not objectively calibrated measurements.",
+          "This comparison evaluates consequences for democracy, not the full human, economic, legal or geopolitical consequences of war. It is not a political or moral prescription.",
+          "Outcomes are changes from current strength. Starting strength is positive; resulting strength is not capped at 50. No specific conflict or time horizon is assumed."
         ],
-        "perspective": "citizen (personal perspective)",
+        "perspective": "Global democratic strength",
         "defaults": {
           "q1": 20,
           "q2": -22,
@@ -1266,59 +1296,63 @@
           {
             "id": "q1",
             "answer": "q1",
-            "text": "How would I feel if intervention protected democracy?",
+            "text": "If military intervention succeeds, what would be the outcome for democracy worldwide?",
             "start": 20,
             "unit": "feeling",
-            "help": "",
-            "mapping": "H: A",
+            "help": "Change relative to democracy worldwide today.",
+            "mapping": "Democratic strength: A",
             "min": -25,
             "max": 25,
-            "step": 1
+            "step": 1,
+            "scale": "general-outcome"
           },
           {
             "id": "q2",
             "answer": "q2",
-            "text": "How would I feel if intervention failed to protect democracy?",
+            "text": "If military intervention fails, what would be the outcome for democracy worldwide?",
             "start": -22,
             "unit": "feeling",
-            "help": "",
-            "mapping": "H: B",
+            "help": "Change relative to democracy worldwide today.",
+            "mapping": "Democratic strength: B",
             "min": -25,
             "max": 25,
-            "step": 1
+            "step": 1,
+            "scale": "general-outcome"
           },
           {
             "id": "q3",
             "answer": "q3",
-            "text": "How would I feel if non-intervention protected democracy?",
+            "text": "If democracy is successfully protected without military intervention, what would be the outcome for democracy worldwide?",
             "start": 8,
             "unit": "feeling",
-            "help": "",
-            "mapping": "H: C",
+            "help": "Change relative to democracy worldwide today.",
+            "mapping": "Democratic strength: C",
             "min": -25,
             "max": 25,
-            "step": 1
+            "step": 1,
+            "scale": "general-outcome"
           },
           {
             "id": "q4",
             "answer": "q4",
-            "text": "How would I feel if non-intervention failed to protect democracy?",
+            "text": "If democracy is not successfully protected without military intervention, what would be the outcome for democracy worldwide?",
             "start": -20,
             "unit": "feeling",
-            "help": "",
-            "mapping": "H: D",
+            "help": "Change relative to democracy worldwide today.",
+            "mapping": "Democratic strength: D",
             "min": -25,
             "max": 25,
-            "step": 1
+            "step": 1,
+            "scale": "general-outcome"
           },
           {
             "id": "q5",
             "answer": "q5",
-            "text": "What chance do I assign to democracy being protected with intervention?",
+            "text": "What are the chances of military intervention successfully protecting democracy?",
             "start": 55,
             "unit": "percent",
             "help": "",
-            "mapping": "H: P",
+            "mapping": "Democratic strength: P",
             "min": 0,
             "max": 100,
             "step": 1
@@ -1326,11 +1360,11 @@
           {
             "id": "q6",
             "answer": "q6",
-            "text": "What chance do I assign to democracy being protected without intervention?",
+            "text": "What are the chances of democracy being successfully protected without military intervention?",
             "start": 55,
             "unit": "percent",
             "help": "",
-            "mapping": "H: Q",
+            "mapping": "Democratic strength: Q",
             "min": 0,
             "max": 100,
             "step": 1
@@ -1338,14 +1372,15 @@
           {
             "id": "q7",
             "answer": "q7",
-            "text": "How emotionally resilient do I feel?",
+            "text": "How strong is democracy worldwide today?",
             "start": 30,
             "unit": "reserve",
-            "help": "",
-            "mapping": "H: N",
+            "help": "Starting strength; resulting strength can exceed 50.",
+            "mapping": "Democratic strength: N",
             "min": 1,
             "max": 50,
-            "step": 1
+            "step": 1,
+            "scale": "starting-resource"
           }
         ],
         "dimensions": {
@@ -1367,55 +1402,80 @@
             "changes": {
               "q5": 25
             },
-            "note": "What chance do I assign to democracy being protected with intervention? Use 25%."
+            "note": "Set the chance of military intervention protecting democracy to 25%, keeping every other current answer fixed."
           },
           {
             "changes": {
               "q5": 75
             },
-            "note": "What chance do I assign to democracy being protected with intervention? Use 75%."
+            "note": "Set the chance of military intervention protecting democracy to 75%, keeping every other current answer fixed."
           }
         ],
         "editorialSource": {
-          "draft": 3,
-          "number": 6
+          "draft": 5,
+          "number": 6,
+          "reconciled": "1.25.0-rc.1"
         },
         "resultView": {
           "version": 2,
           "compactResult": true,
           "adaptiveMoneySteps": true,
-          "goLabel": "Support intervention",
-          "stayLabel": "Oppose intervention",
+          "goLabel": "Military intervention",
+          "stayLabel": "No military intervention",
           "reasons": {
-            "go": "In this illustration, your estimates of the consequences of defending democracy or declining to fight favour “Support intervention”.",
-            "stay": "In this illustration, your estimates of the consequences of defending democracy or declining to fight favour “Oppose intervention”.",
+            "go": "On your assumptions, military intervention has the higher illustrative score for global democratic strength.",
+            "stay": "On your assumptions, no military intervention has the higher illustrative score for global democratic strength.",
             "equal": "Neither choice comes out ahead under these estimates.",
             "unresolved": "These estimates are too finely balanced for a reliable preference."
           },
-          "context": "the consequences of defending democracy or declining to fight",
+          "context": "changes in global democratic strength with and without military intervention",
           "graph": {
             "resourcesLabels": {
               "money": "Money to fall back on",
-              "happiness": "Emotional reserves"
+              "happiness": "Starting democratic strength"
             },
             "axes": {
               "happiness.resources": {
-                "label": "Emotional reserves",
-                "title": "How emotional reserves change this decision"
+                "label": "Starting democratic strength",
+                "title": "How starting democratic strength changes this comparison"
               },
               "q5": {
-                "label": "What chance do I assign to democracy being protected with intervention",
-                "title": "How this chance changes the decision"
+                "label": "Chance democracy is protected with intervention",
+                "title": "How success with intervention changes this comparison"
               },
               "q6": {
-                "label": "What chance do I assign to democracy being protected without intervention",
-                "title": "How this chance changes the decision"
+                "label": "Chance democracy is protected without intervention",
+                "title": "How protection without intervention changes this comparison"
               }
             }
           },
           "displayLimitations": [
-            "Hypothetical assumptions only; no policy recommendation. Human lives, international law, diplomacy and collective welfare cannot be reduced to one citizen’s feelings."
-          ]
+            "These subjective assessments describe global democratic strength and are not objectively calibrated measurements.",
+            "This comparison evaluates consequences for democracy, not the full human, economic, legal or geopolitical consequences of war. It is not a political or moral prescription.",
+            "Outcomes are changes from current strength. Starting strength is positive; resulting strength is not capped at 50. No specific conflict or time horizon is assumed."
+          ],
+          "outcomes": {
+            "go": [
+              "Intervention protects democracy",
+              "Intervention fails to protect democracy"
+            ],
+            "stay": [
+              "Democracy is protected without intervention",
+              "Democracy is not protected without intervention"
+            ]
+          }
+        },
+        "resources": {
+          "happiness": {
+            "id": "global-democratic-strength",
+            "kind": "general",
+            "name": "Global democratic strength",
+            "startingLabel": "Starting democratic strength",
+            "consequenceLabel": "Changes in global democratic strength",
+            "outcomeScale": "general-outcome",
+            "startingScale": "starting-resource",
+            "subjectiveNote": "Democratic-strength assessments are subjective changes relative to today, not an objectively calibrated index."
+          }
         }
       }
     },
