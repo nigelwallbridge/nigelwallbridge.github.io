@@ -1,9 +1,9 @@
 {
-  "release": "1.25.0-rc.1",
+  "release": "1.25.0",
   "environment": "staging",
-  "libraryVersion": "editorial-master-06-scales-01",
+  "libraryVersion": "editorial-master-07-production-01",
   "marketingVersion": "marketing-frontpage-02",
-  "cacheVersion": "b9e0d78792b3f0ff",
+  "cacheVersion": "577556726cfb000e",
   "files": [
     "catalog.js",
     "classic/index.html",

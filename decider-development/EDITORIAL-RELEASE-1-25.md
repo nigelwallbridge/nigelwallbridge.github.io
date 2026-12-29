@@ -1,0 +1,13 @@
+# Editorial consolidation 1.25.0
+
+The owner authorises direct production after satisfactory tests. Draft 06 supplies all 46 examples and three optional versions. Draft 07, delivered privately, is the clean reconciled master with Track Changes enabled. The separate scale workbook is updated to production status. No owner source documents are committed here.
+
+There are 253 revised questions/support entries, decision-specific result lines, resource descriptions and graph labels. Example 10 uses National well-being with the existing General scales. Example 3 uses company effectiveness and the approved 30000 cash recovery cost. Example 6 uses global democratic strength. All 49 translated numerical configurations and configured weights/sensitivities exactly match staging 47f521de526aec609cac6f0c66ef41f096346a2b. Original calculation, precision, translation, mixed/Extended, graph and control modules are unchanged. Direct entry remains Money, Happiness and Both. No new features, engine changes or redesign.
+
+Minor source issues resolved: blank example 15 reserves graph label; missing example 18 control/mapping cells; leading ellipses/capitalisation; graph order matched to its actual axes; example 40 Happiness-only result no longer claims to include moving costs; example 24 mixed result includes the existing extra travel costs. No numerical correction or recalibration was required.
+
+Checks: 46 examples / 49 profiles, 80 sensitivities, 125 diagnostic axes; 340 independent 120-decimal checks; 316 prior fixtures and 184 prior oracles; all eight established legacy test files; browser regression for all examples and optional/direct configurations, current-answer graphs, precise controls, reset, back/forward and offline. Resource-scale checks cover all 101 positions and preserved emotional vocabulary. Phone checks are browser emulation, not physical hardware.
+
+Rollback: recovery/production-1.24.0-before-1.25.0 points to 4a8a32cb98978f104fb6dfd211b28252e0ec05ea. Render previously live deploy dep-dcp3b1ek1f9s73dhrlpg. Restore only sigfi from that branch in a forward commit, or roll back that existing Render deployment; preserve unrelated paths. Existing immutable assets and v1 cache are retained. New data uses schema 2/v2 cache; old open configurations must not be replaced. New pages receive the current application without reinstall or cache clearing; first offline use must wait for caching to complete.
+
+Production promotion is limited to sigfi and development release records. Domains, Render configuration, MCP/authentication services, marketing, unrelated websites and paid features must remain unchanged.
