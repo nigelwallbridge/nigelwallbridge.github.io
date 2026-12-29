@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "editorial-master-05",
+  "version": "editorial-master-05-football-01",
   "sourceDraft": 3,
-  "release": "1.24.0",
+  "release": "1.24.1-rc.1",
   "order": [
     "get-married",
     "football-recruitment",
@@ -247,7 +247,7 @@
         "category": "money",
         "defaultMode": "simplified",
         "period": "Three years",
-        "story": "The club board considers borrowing to recruit better players. Compare recruitment with no incremental investment over three years. Money only; club and owners perspective.",
+        "story": "The club and its owners compare recruiting better players with continuing without the investment over three years. Returns are after normal operating costs but before the all-in cost of the new players. If the new players do not work out, the club is assumed to earn the same return as it would without them, while still paying their full cost.",
         "go": "Recruit the new players",
         "stay": "Continue without the investment",
         "importance": "Pretty important",
@@ -257,7 +257,7 @@
           "happiness": 0.5
         },
         "limitations": [
-          "Illustrative club; financial survival only, not sporting glory. Baseline no incremental change."
+          "Illustrative club; financial comparison only, not sporting glory. All amounts cover the same three years. The no-investment return is also used as the return before recruitment costs if the new players do not work out. The £180 million successful return includes, rather than adds to, the £30 million baseline."
         ],
         "perspective": "The club and its owners",
         "defaults": {
@@ -283,10 +283,10 @@
           {
             "id": "q2",
             "answer": "q2",
-            "text": "If we do really well, how much extra money could the club bring in?",
+            "text": "If we do really well, how much money could the club bring in?",
             "start": 180000000,
             "unit": "money",
-            "help": "",
+            "help": "Before the cost of the new players; after normal operating costs.",
             "mapping": "M: better",
             "min": 0,
             "max": 400000000,
@@ -295,19 +295,20 @@
           {
             "id": "q3",
             "answer": "q3",
-            "text": "And if things don't go to plan?",
+            "text": "Without the new players, how much money will the club make?",
             "start": 30000000,
             "unit": "money",
-            "help": "",
-            "mapping": "M: weak",
-            "min": 0,
+            "help": "Also assumed to be the return if the new players do not work out.",
+            "mapping": "M: B = q3 − q1; C = D = q3.",
+            "min": -60000000,
             "max": 60000000,
-            "step": 1
+            "step": 1,
+            "allowNegative": true
           },
           {
             "id": "q4",
             "answer": "q4",
-            "text": "What are the chances this pays off?",
+            "text": "What are the chances the new players will work out?",
             "start": 70,
             "unit": "percent",
             "help": "",
@@ -342,8 +343,8 @@
                 "q3",
                 "q1"
               ],
-              "C": 0,
-              "D": 0,
+              "C": "q3",
+              "D": "q3",
               "p": "q4",
               "resources": "q5"
             }
@@ -353,9 +354,9 @@
         "sensitivities": [
           {
             "changes": {
-              "q5": 80000000
+              "q4": 80
             },
-            "note": "Reduce financial capacity to £80 million."
+            "note": "Increase the chance the new players work out from 70% to 80%, keeping every other current answer fixed."
           }
         ],
         "editorialSource": {
@@ -369,12 +370,12 @@
           "goLabel": "Make the investment",
           "stayLabel": "Don't make the investment",
           "reasons": {
-            "go": "On your estimates, the potential financial rewards of recruiting better players justify the financial risk to the club under the model.",
-            "stay": "On your estimates, the potential financial rewards of recruiting better players do not justify the financial risk to the club.",
+            "go": "On your estimates, recruiting the players beats continuing without the investment after allowing for recruitment costs, possible returns and the club’s financial capacity.",
+            "stay": "Continuing without the investment comes out ahead after allowing for recruitment costs, possible returns and the club’s financial capacity.",
             "equal": "Neither choice comes out ahead under these estimates.",
             "unresolved": "These estimates are too finely balanced for a reliable preference."
           },
-          "context": "recruitment costs, stronger results and the club’s ability to absorb losses",
+          "context": "the return available without recruitment, recruitment costs and the club’s ability to absorb losses",
           "graph": {
             "resourcesLabels": {
               "money": "Club's financial reserves",
@@ -392,8 +393,14 @@
             }
           },
           "displayLimitations": [
-            "Illustrative club; financial survival only, not sporting glory. Baseline no incremental change."
+            "Illustrative club; financial comparison only, not sporting glory. All amounts cover the same three years. The no-investment return is also used as the return before recruitment costs if the new players do not work out. The £180 million successful return includes, rather than adds to, the £30 million baseline."
           ]
+        },
+        "editorialCorrection": {
+          "revision": "football-01",
+          "baselineReturn": "q3 populates B before player costs, and C and D directly",
+          "successfulReturn": "q2 is total before player costs, not an addition to q3",
+          "negativeReturnAllowed": true
         }
       }
     },

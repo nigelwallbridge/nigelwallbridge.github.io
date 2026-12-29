@@ -1,9 +1,9 @@
 {
-  "release": "1.24.0",
+  "release": "1.24.1-rc.1",
   "environment": "staging",
-  "libraryVersion": "editorial-master-05",
+  "libraryVersion": "editorial-master-05-football-01",
   "marketingVersion": "marketing-frontpage-02",
-  "cacheVersion": "06ef209eee148f56",
+  "cacheVersion": "24e77781f8057c5b",
   "files": [
     "catalog.js",
     "classic/index.html",
